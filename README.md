@@ -1,8 +1,7 @@
 ### Hi I'm yxxnhx 👋
 
 ### Intro
-<p>안녕하세요, 지식은 나누고 경험은 더하며 노하우를 곱하며 성장하는 개발자 서윤하입니다.
-<br />"몰입"이라는 강점을 가지고 코드에 몰입하여 계속해서 고민하고 또 고민하며 앞으로 나아가는 중입니다💪</p>
+<p>안녕하세요, 문제는 원인까지 파고들고, 반복은 구조로 바꾸는 프론트엔드 개발자 서윤하입니다 💪</p>
 
 <a href="https://snowy-reminder-6c9.notion.site/yxxnhx-bf60dd1caffa836d99aa81a6fa6fbeb0?pvs=143" target="_blank">
 <img src="https://img.shields.io/badge/Notion-000000?style=flat-square&logo=Notion&logoColor=white"/></a>
